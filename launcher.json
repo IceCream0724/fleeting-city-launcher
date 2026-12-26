@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "force": true,
   "requireReady": true,
   "maintenance": false,
   "leaderboard": { "url": "https://twfsixnwilzebvydlpvn.supabase.co", "key": "sb_publishable_gUjlj0Rf6wVngYJDlM0vpA_Dnt2V4Ze" },
-  "notes": "・可以直接在啟動器輸入玩家名稱\n・沒有安裝 FiveM 時，可以一鍵下載安裝\n・修正部分玩家進城時跳出「找不到應用程式」而無法進城的問題\n・伺服器維修時，點「進入城市」可以玩小恐龍並比拼全服排行榜",
+  "notes": "・可以直接在啟動器輸入玩家名稱\n・沒有安裝 FiveM 時，可以一鍵下載安裝\n・修正部分玩家進城時跳出「找不到應用程式」而無法進城的問題\n・伺服器維修或關閉時，點「進入城市」都可以玩小恐龍並比拼全服排行榜",
   "download": "https://github.com/IceCream0724/fleeting-city-launcher/releases/latest/download/FleetingCity-Launcher.exe",
   "discordUrl": "https://discord.gg/RQQQjnJTUj",
   "announcements": [
